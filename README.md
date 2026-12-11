@@ -40,5 +40,5 @@ using modern software engineering practices.
 
 \## Developer
 
-Your Name
+Prem Santhosh Gogulamudi
 
